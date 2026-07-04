@@ -1,4 +1,4 @@
-# AWS Prácticas de Arquitectura
+# Prácticas de AWS Arquitectura
 
   - Conocimientos Esenciales de AWS
   - Diseño de Soluciones de Identidad y Gobernanza – Parte I
