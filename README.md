@@ -1,4 +1,4 @@
-# AWS Prácticas Mega Repo
+# AWS Prácticas de Arquitectura
 
   - Conocimientos Esenciales de AWS
   - Diseño de Soluciones de Identidad y Gobernanza – Parte I
